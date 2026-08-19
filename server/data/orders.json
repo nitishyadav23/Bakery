@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ORD-9821",
+    "customerName": "Sophia Martinez",
+    "email": "sophia@example.com",
+    "phone": "+1 (555) 234-5678",
+    "deliveryAddress": "742 Evergreen Terrace, Suite 4B",
+    "deliveryDate": "2026-08-16",
+    "deliveryTimeSlot": "14:00 - 16:00 (Afternoon)",
+    "items": [
+      {
+        "cakeId": "cake-1",
+        "cakeName": "Royal Dark Truffle Cake",
+        "size": "1.0 kg",
+        "isEggless": true,
+        "customText": "Happy 25th Birthday Chloe!",
+        "unitPrice": 75.6,
+        "quantity": 1,
+        "addons": [
+          "Sparkler Candles",
+          "Birthday Topper"
+        ]
+      }
+    ],
+    "totalAmount": 85.6,
+    "paymentMethod": "Credit Card (Visa ending in 4242)",
+    "paymentStatus": "Paid",
+    "status": "Out for Delivery",
+    "createdAt": "2026-08-15T08:30:00Z",
+    "updatedAt": "2026-08-16T14:20:02.725Z"
+  },
+  {
+    "id": "ORD-9822",
+    "customerName": "Liam Johnson",
+    "email": "liam.j@example.com",
+    "phone": "+1 (555) 987-6543",
+    "deliveryAddress": "128 Baker Street, Floor 2",
+    "deliveryDate": "2026-08-15",
+    "deliveryTimeSlot": "18:00 - 20:00 (Evening)",
+    "items": [
+      {
+        "cakeId": "cake-3",
+        "cakeName": "Salted Caramel Biscoff Drip",
+        "size": "0.5 kg",
+        "isEggless": false,
+        "customText": "Congrats on Promotion!",
+        "unitPrice": 45,
+        "quantity": 1,
+        "addons": [
+          "Greeting Card"
+        ]
+      }
+    ],
+    "totalAmount": 48,
+    "paymentMethod": "UPI / Digital Wallet",
+    "paymentStatus": "Paid",
+    "status": "Out for Delivery",
+    "createdAt": "2026-08-15T09:15:00Z",
+    "updatedAt": "2026-08-16T14:21:07.762Z"
+  }
+]
